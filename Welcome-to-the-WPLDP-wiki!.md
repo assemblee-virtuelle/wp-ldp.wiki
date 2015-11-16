@@ -1,4 +1,3 @@
-# Welcome to the WPLDP wiki!
 The aim of this project is to provide a LPD based plugin for Wordpress.
 This wiki will help you installing and using this plugin, by providing as much information as possible
 
@@ -21,5 +20,10 @@ Once the Wordpress demo site is up and running and you can access the backend, p
 
 Once it is done, you can then access the backend of your website, go to the plugin section, and activate the plugin.
 
+# Usage
+If the plugin is properly installed, you should be able to access a new "Resources" menu in the backend, located as follows:
 
+<p align="center">
+  <img src="" alt="Resources menu location image" />
+</p>
 
