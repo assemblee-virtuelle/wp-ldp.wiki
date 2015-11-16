@@ -8,9 +8,34 @@ Additionally, as this is a Wordpress plugin, the next step will be to install Wo
 So, begin by downloading the current Wordpress version here: https://wordpress.org/
 Then, I will leave you with the official Wordpress documentation as it is pretty straightforward: https://codex.wordpress.org/Installing_WordPress
 
+# Apache configuration
+As the plugin is using specific permalinks to deliver content from the included templates pages, you will need to make sure Apache is able to deliver rewritten URLs.
+
+First step is to ensure you enable the apache2 rewrite module:
+
+      sudo a2enmod rewrite
+
+Then restart the apache2 service:
+
+      sudo service apache2 restart
+
+Then, in your apache default virtual host configuration located in /etc/apache2/sites-avaible/000-default.conf, modify the AllowOverride flag from None to All, to allow the module to work properly. The exact syntax should then be:
+
+      AllowOverride all
+
+For more explaination on this part please refer to either the Apache documentation or StackOverflow resources, such as here: http://stackoverflow.com/questions/17745310/how-to-enable-mod-rewrite-in-lamp-on-ubuntu
+
+All the configurations presented here is based on a classic Ubuntu Distribution. If you work on Mac or Windows please feel free to enrich all of the sections.
+
+# Wordpress configuration
+Then in the Wordpress backend, you will need to go to the 'Settings' > 'Permalinks' section, and choose the PostName configuration for handling your LDP resources permalinks.
+
+Then save, and continue with the...
+
 # Plugin installation
 Once the Wordpress demo site is up and running and you can access the backend, please open a Terminal in the my-site/wp-content/plugins/ directory and clone the repository here by using:
 
     git clone https://github.com/assemblee-virtuelle/wpldp.git
 
-Once it is done, you can then access the backend of your website, go to the plugin section, and activate the plugin.
+Once it is done, you can then access the backend of your website, go to the 'Plugins' section, and activate the 'wpldp' plugin. If the activation does not send any error, please check the [Usage](https://github.com/assemblee-virtuelle/wpldp/wiki/Usage) section to begin using the plugin!
+
