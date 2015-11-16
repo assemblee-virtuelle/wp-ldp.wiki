@@ -26,7 +26,7 @@ You can also access the list of json-ld formatted resources definitions at the u
 
 Here is a schema of the current architecture of the plugin:
 <p align="center">
-   <img src="https://raw.githubusercontent.com/wiki/assemblee-virtuelle/wpldp/img/WP-LDP.png" alt="Plugin architecture schema" />
+   <img src="https://github.com/assemblee-virtuelle/wpldp/wiki/img/WP-LDP.png" alt="Plugin architecture schema" />
 </p>
 
 # Usage
