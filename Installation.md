@@ -37,5 +37,12 @@ Once the Wordpress demo site is up and running and you can access the backend, p
 
     git clone https://github.com/assemblee-virtuelle/wpldp.git
 
+You also have to get the submodules we use in this project by executing the two following commands
+
+    git submodule update
+    git submodule init
+
+Those commands should launch the cloning of some projects in the /library/ folder.
+
 Once it is done, you can then access the backend of your website, go to the 'Plugins' section, and activate the 'wpldp' plugin. If the activation does not send any error, please check the [Usage](https://github.com/assemblee-virtuelle/wpldp/wiki/Usage) section to begin using the plugin!
 
