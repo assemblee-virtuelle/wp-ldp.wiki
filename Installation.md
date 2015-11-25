@@ -44,5 +44,19 @@ You also have to get the submodules we use in this project by executing the two 
 
 Those commands should launch the cloning of some projects in the /library/ folder.
 
+Next step, getting the JSONEditor library we use. First, go to the library/js folder
+
+    cd library/js 'From the plugin directory
+
+Then you can install the project using NPM or Bower:
+
+    npm install jsoneditor
+
+or
+
+    bower install jsoneditor
+
+Those commands should create a node_modules folder and download the jsoneditor library and its dependencies there.
+
 Once it is done, you can then access the backend of your website, go to the 'Plugins' section, and activate the 'wpldp' plugin. If the activation does not send any error, please check the [Usage](https://github.com/assemblee-virtuelle/wpldp/wiki/Usage) section to begin using the plugin!
 
