@@ -33,6 +33,15 @@ Then in the Wordpress backend, you will need to go to the 'Settings' > 'Permalin
 Then save, and continue with the...
 
 # Plugin installation
+
+## Plugin download
+
+You can download a packaged version of the plugin [from our website](http://www.virtual-assembly.org/projects/)
+
+[Direct download link here](http://www.virtual-assembly.org/wp-content/uploads/2016/03/wpldp.tar.gz)
+
+## Installing from source
+ 
 Once the Wordpress demo site is up and running and you can access the backend, please open a Terminal in the my-site/wp-content/plugins/ directory and clone the repository here by using:
 
     git clone https://github.com/assemblee-virtuelle/wpldp.git
