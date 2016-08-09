@@ -48,8 +48,8 @@ Once the Wordpress demo site is up and running and you can access the backend, p
 
 You also have to get the submodules we use in this project by executing the two following commands
 
-    git submodule update
     git submodule init
+    git submodule update
 
 Those commands should launch the cloning of some projects in the /library/ folder.
 
