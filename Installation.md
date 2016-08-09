@@ -67,6 +67,4 @@ or
 
 Those commands should create a node_modules folder and download the jsoneditor library and its dependencies there.
 
-Once it is done, you can then access the backend of your website, go to the 'Plugins' section, and activate the 'wpldp' plugin. If the activation does not send any error, please check the [Usage](https://github.com/assemblee-virtuelle/wpldp/wiki/Usage) section to begin using the plugin!
-
-Then, you can move on to [The first usage](https://github.com/assemblee-virtuelle/wpldp/wiki/The-first-usage) wiki page ;-)
+Once it is done, you can then access the backend of your website, go to the 'Plugins' section, and activate the 'wpldp' plugin. If the activation does not send any error, you can move on to [The first usage](https://github.com/assemblee-virtuelle/wpldp/wiki/The-first-usage) wiki page ;-)
