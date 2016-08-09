@@ -30,4 +30,4 @@ Here is a schema of the current architecture of the plugin:
 </p>
 
 # Usage
-See here: https://github.com/assemblee-virtuelle/wpldp/wiki/Usage
+See here: https://github.com/assemblee-virtuelle/wpldp/wiki/The-first-usage
