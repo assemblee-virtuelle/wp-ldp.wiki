@@ -1,6 +1,6 @@
 ## Settings
 
-As all plugins, the first thing you should do after the installation is to validate the settings. As in WpLDP, you have a specific settings allowing users to initialize the Resources Containers based on the PAIR (Project - Actors - Ideas - Resources) ontology.
+As all plugins, the first thing you should do after the installation is to validate the settings. As in WPLDP, you have a specific settings allowing users to initialize the Resources Containers based on the PAIR (Project - Actors - Ideas - Resources) ontology.
 
 For that, please go to `Settings -> WpLDP Settings`, check the "Initialize the PAIRs Containers" available option and save.
 
