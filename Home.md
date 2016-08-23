@@ -2,7 +2,7 @@
 The aim of this project is to provide a LDP based plugin for Wordpress.
 This wiki will help you installing and using this plugin, by providing as much information as possible.
 
-If you want to understand the context or contribute (Why this plugin, business model, governance, how to contributute, etc.) you can open this link (in french) : http://91.134.140.110:8080/index.php/WordPress_LDP
+If you want to understand the context or contribute (why this plugin, business model, governance, how to contributute, etc.) you can open this link (in french) : http://91.134.140.110:8080/index.php/WordPress_LDP
 
 # Installation
 See here: https://github.com/assemblee-virtuelle/wpldp/wiki/Installation
