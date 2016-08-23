@@ -23,13 +23,13 @@ Once saved, you should be able to access the definition of the PAIRs basics cont
 </p>
 
 ## Containers
-The containers are equivalent to the folders containing your resources in a filesystem, with a major difference which is that they also implies the data model of the resources themselves. So, if you look into one of the containers definition, you will see that there is a Model metadata associated to it, consisting into a JSON simplified version of the PAIR Object Model.
+The containers are equivalent to the folders containing your resources in a filesystem, with a major difference which is that they also imply the data model of the resources themselves. So, if you look into one of the containers definition, you will see that there is a Model metadata associated to it, consisting into a JSON simplified version of the PAIR Object Model.
 
 <p align="center">
   <img src="https://github.com/assemblee-virtuelle/wpldp/wiki/img/json-model.png" alt="Default actor data model" />
 </p>
 
-The complete PAIR ontology for use in purely Semantic Web applications [can be find here.](https://github.com/assemblee-virtuelle/pair/).
+The complete PAIR ontology for use in purely Semantic Web applications [can be found here.](https://github.com/assemblee-virtuelle/pair/).
 
 ## Resources
 Once the plugin is properly installed and configured, you should be able to access a new "Resources" menu in the backend, located as follows:
