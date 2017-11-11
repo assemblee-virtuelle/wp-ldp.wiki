@@ -36,12 +36,10 @@ Then save, and continue with the...
 
 ## Plugin download
 
-You can download a packaged version of the plugin [from our website](http://www.virtual-assembly.org/projects/)
-
-[Direct download link here](http://www.virtual-assembly.org/wp-content/uploads/2016/03/wpldp.tar.gz)
+You can install the last stable version of this plugin from the WordPress plugin repository, [check here](https://wordpress.org/plugins/wp-ldp/)
 
 ## Installing from source
- 
+
 Once the Wordpress demo site is up and running and you can access the backend, please open a Terminal in the my-site/wp-content/plugins/ directory and clone the repository here by using:
 
     git clone https://github.com/assemblee-virtuelle/wpldp.git
